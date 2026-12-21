@@ -341,7 +341,7 @@ export default function FrontPage() {
 
     try {
       const url = recordId ? `${API_BASE}/api/frontpage/${recordId}` : `${API_BASE}/api/frontpage`;
-      const method = recordId ? "PUT" : "POST";
+      const method = "POST";
       const res = await fetch(url, {
         method,
         mode: 'cors',
